@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+_s/
+_tmp/
+*_*.json
+*.reroutes.json
+node_modules/
+*.pdf
+.venv/
