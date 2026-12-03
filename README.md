@@ -1,4 +1,4 @@
-# Smart rebalancing and routing of shared scooters — hackathon prototype
+# Smart rebalancing and routing of shared scooters - hackathon prototype
 
 Solution for the Week 14 brief (`benchmarks_v2`, 1000 synthetic weekday scenarios).
 Everything is plain Python 3 (standard library only), no external dependencies.
